@@ -1,5 +1,6 @@
 import { spawn } from "node:child_process";
 import { ImageRegistriesService, ImageRegistryPermissions } from "./client";
+import { UserError } from "./error";
 
 /**
  * Gets push and pull credentials for Cloudflare's managed image registry

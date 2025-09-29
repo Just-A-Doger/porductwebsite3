@@ -1,5 +1,6 @@
 import { buildImage } from "./build";
 import { ExternalRegistryKind } from "./client/models/ExternalRegistryKind";
+import { UserError } from "./error";
 import { getCloudflareContainerRegistry } from "./knobs";
 import { dockerLoginManagedRegistry } from "./login";
 import { getCloudflareRegistryWithAccountNamespace } from "./registry";
